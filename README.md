@@ -3,6 +3,7 @@
 [![Paper: Bioinformatics 2026](https://img.shields.io/badge/paper-Bioinformatics%202026-blue)](https://doi.org/10.1093/bioinformatics/btag675)
 [![PARTAKER v1 on Zenodo](https://img.shields.io/badge/v1-Zenodo%2010.5281%2Fzenodo.18844425-lightgrey)](https://doi.org/10.5281/zenodo.18844425)
 ![Python 3.10 | 3.11](https://img.shields.io/badge/python-3.10%20%7C%203.11-blue)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 **Analyze your time-lapse microscopy straight from the microscope, from raw ND2 files to single cells, biofilms and a digital twin.**
 
@@ -58,6 +59,10 @@ GitHub's "Cite this repository" button uses [CITATION.cff](CITATION.cff).
 ## Contributing
 
 Bug reports, feature requests and pull requests are welcome. Please open an [issue](https://github.com/SamOliveiraLab/partaker-v2/issues) first for larger changes.
+
+## License
+
+PARTAKER v2 is released under the [MIT License](LICENSE), the same license as PARTAKER v1.
 
 ## Acknowledgements
 

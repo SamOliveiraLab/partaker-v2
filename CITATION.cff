@@ -14,6 +14,7 @@ authors:
   - family-names: "Oliveira"
     given-names: "Samuel M. D."
 repository-code: "https://github.com/SamOliveiraLab/partaker-v2"
+license: MIT
 keywords:
   - microscopy
   - time-lapse
