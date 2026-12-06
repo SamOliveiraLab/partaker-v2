@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use PARTAKER in your research, please cite the paper below."
+title: "PARTAKER v2: biofilm and single-cell analysis of time-lapse microscopy, with a digital twin"
+type: software
+authors:
+  - family-names: "Libutti-Núñez"
+    given-names: "Henrique H."
+  - family-names: "Akindipe"
+    given-names: "Bukola A."
+  - family-names: "Rastaghi"
+    given-names: "Hamed"
+  - family-names: "Hashemi"
+    given-names: "Nona"
+  - family-names: "Oliveira"
+    given-names: "Samuel M. D."
+repository-code: "https://github.com/SamOliveiraLab/partaker-v2"
+keywords:
+  - microscopy
+  - time-lapse
+  - single-cell analysis
+  - biofilm
+  - microfluidics
+  - deep learning
+  - digital twin
+preferred-citation:
+  type: article
+  title: "Partaker: deep-learning-based single-cell-resolution analysis of multi-dimensional, long-term, microfluidic-based time-lapse microscopy data"
+  authors:
+    - family-names: "Libutti-Núñez"
+      given-names: "Henrique H."
+    - family-names: "Akindipe"
+      given-names: "Bukola A."
+    - family-names: "Rastaghi"
+      given-names: "Hamed"
+    - family-names: "Hashemi"
+      given-names: "Nona"
+    - family-names: "Oliveira"
+      given-names: "Samuel M. D."
+  journal: "Bioinformatics"
+  year: 2026
+  volume: 42
+  issue: 9
+  start: "btag675"
+  doi: "10.1093/bioinformatics/btag675"
+  url: "https://doi.org/10.1093/bioinformatics/btag675"
